@@ -1,0 +1,10 @@
+0 Agua Oxigenada
+1 Amoxicilina
+2 Aspirina
+3 Ciprofloxacino
+4 Ibuprufeno
+5 Loratadina
+6 Losartan
+7 Metaformina
+8 Omeprazol
+9 Paracetamol
